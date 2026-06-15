@@ -1,0 +1,28 @@
+/* Import student profile styles as base */
+@import '../student/StudentProfile.css';
+
+.admin-profile-header-bg {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+}
+
+.admin-profile-avatar-xl {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD2Ta-Fe28chFrJtGutD1XvwCCh-48zr7p5aBttcFt6IrLw-cwoXwmDE9jtO__lUJC-Sh_WVlAeGjcl38U78pxa93g0BJxAskK2tCxNCBJSICCWhUoanIctMS_rCchF8p5fHTqkJvTPxXRbnWoTphr9W6WlfxC-Vpwd2fGcch00nvwGkmYbodYLwF-9ibmU6JTDPYjGreBEaTG7cbUd_Q2IBzECZ1juYTAQ9dx3LrkeCtJs5hJi-_uSiKSIANt6H0Lghg1Q-S2t7ms);
+  background-color: #ffffff;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 4px solid #ffffff;
+}
+
+.admin-profile-section-text {
+  white-space: pre-line;
+}
+
+.admin-profile-edu-icon {
+  color: #0f172a;
+}
+
+.admin-profile-project-actions {
+  margin-left: auto;
+}

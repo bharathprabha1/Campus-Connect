@@ -1,0 +1,29 @@
+.custom-avatar {
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--bg-light);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.avatar-xs { width: 24px; height: 24px; }
+.avatar-sm { width: 32px; height: 32px; }
+.avatar-md { width: 48px; height: 48px; }
+.avatar-lg { width: 64px; height: 64px; }
+.avatar-xl { width: 120px; height: 120px; }
+
+.avatar-placeholder {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.avatar-xs .avatar-placeholder { font-size: 10px; }
+.avatar-sm .avatar-placeholder { font-size: 12px; }
+.avatar-md .avatar-placeholder { font-size: 18px; }
+.avatar-lg .avatar-placeholder { font-size: 24px; }
+.avatar-xl .avatar-placeholder { font-size: 48px; }
